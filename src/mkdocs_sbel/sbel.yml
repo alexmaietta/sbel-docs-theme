@@ -1,0 +1,30 @@
+name: Simulation Based Engineering Lab
+short_name: SBEL
+url: https://sbel.wisc.edu/
+university: University of Wisconsin–Madison
+university_url: https://www.wisc.edu/
+
+social:
+  - icon: fontawesome/brands/linkedin
+    link: https://www.linkedin.com/company/uw-sbel/
+    name: SBEL on LinkedIn
+
+projects:
+  - name: Project Chrono
+    url: https://projectchrono.org/
+    repo: https://github.com/projectchrono/chrono
+    description: Open-source multi-physics simulation engine
+  - name: Chrono Compute
+    url: https://alexmaietta.github.io/chrono-compute/
+    repo: https://github.com/alexmaietta/chrono-compute
+    description: Cross-platform GPU compute and render hardware interface
+  - name: DEM-Engine
+    url: https://github.com/projectchrono/DEM-Engine
+    description: Dual-GPU DEM solver with complex grain geometry support
+  - name: Total Lagrangian FEA
+    url: https://github.com/uwsbel/Total-Lagrangian-FEA
+  - name: NeDM
+    url: https://github.com/uwsbel/NeDM
+    description: Neural dynamics modeling
+  - name: Chrono Batch Render
+    url: https://github.com/uwsbel/chrono-batch-render

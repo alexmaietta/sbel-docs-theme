@@ -1,0 +1,26 @@
+{% set sbel = config.extra.sbel %}
+<div class="md-copyright sbel-credit">
+  {% if sbel %}
+    <div class="sbel-credit__lab">
+      <a href="{{ sbel.url }}" class="sbel-credit__mark" aria-label="{{ sbel.name }}">{% include "partials/sbel-logo.html" %}</a>
+      <span>
+        {{ config.site_name }} is developed at the
+        <a href="{{ sbel.url }}">{{ sbel.name }}</a>,
+        <a href="{{ sbel.university_url }}">{{ sbel.university }}</a>.
+      </span>
+    </div>
+    {% if sbel.projects %}
+      <div class="sbel-credit__projects">
+        <span class="sbel-credit__label">More from {{ sbel.short_name }}</span>
+        {% for project in sbel.projects %}
+          <a href="{{ project.url }}"{% if project.description %} title="{{ project.description }}"{% endif %}>{{ project.name }}</a>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endif %}
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">
+      {{ config.copyright }}
+    </div>
+  {% endif %}
+</div>

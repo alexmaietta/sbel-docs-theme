@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mkdocs-sbel"
+version = "0.1.0"
+description = "Simulation Based Engineering Lab branding and minimal theme for MkDocs Material"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Alex Maietta" }]
+dependencies = [
+    "mkdocs>=1.6,<2",
+    "mkdocs-material>=9.5,<10",
+    "pyyaml>=6",
+]
+
+[project.entry-points."mkdocs.plugins"]
+sbel = "mkdocs_sbel.plugin:SbelPlugin"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mkdocs_sbel"]
