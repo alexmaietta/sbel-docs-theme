@@ -1,5 +1,5 @@
-site_name: Example Project
-site_description: "Preview of the SBEL docs theme"
+site_name: Demo Project
+site_description: "A demo site for the SBEL docs theme"
 repo_url: https://github.com/alexmaietta/sbel-docs-theme
 repo_name: GitHub
 strict: true
@@ -50,6 +50,8 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.tabbed:
       alternate_style: true
+  - pymdownx.keys
+  - def_list
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
@@ -68,6 +70,10 @@ plugins:
 nav:
   - Home:
       - index.md
+      - Getting started: getting-started.md
       - Components: components.md
   - Guides:
       - guides/index.md
+      - First simulation: guides/first-simulation.md
+  - Reference:
+      - reference/index.md

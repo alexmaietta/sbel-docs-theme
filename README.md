@@ -1,5 +1,10 @@
 # sbel-docs-theme
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="demo/screenshots/home-dark.png">
+  <img alt="Home page of the demo site in the SBEL docs theme" src="demo/screenshots/home-light.png">
+</picture>
+
 Simulation Based Engineering Lab branding for MkDocs Material docs. It keeps a minimal Material look and adds the SBEL logo, favicons, a lab credit in the footer and links to the lab's other projects.
 
 ## Use it
@@ -30,7 +35,7 @@ plugins:
   - sbel
 ```
 
-[example/mkdocs.yml](example/mkdocs.yml) has a complete config with the color scheme toggle and the recommended features.
+[demo/mkdocs.yml](demo/mkdocs.yml) has a complete config with the color scheme toggle and the recommended features.
 
 ## What it adds
 
@@ -71,9 +76,13 @@ python scripts/sbel_logo.py src/mkdocs_sbel/templates/assets/sbel
 mv src/mkdocs_sbel/templates/assets/sbel/sbel-logo.html src/mkdocs_sbel/templates/partials/
 ```
 
-## Preview
+## Demo
+
+[demo/](demo/) is a small docs site for a fictional project. It has a home page with a hero, cards and code tabs, a getting started page, a guide, a reference page with tables and definition lists, and a page that shows every component. Use it to check theme changes in both color schemes.
 
 ```
 pip install -e .
-mkdocs serve -f example/mkdocs.yml
+mkdocs serve -f demo/mkdocs.yml
 ```
+
+The screenshots in [demo/screenshots/](demo/screenshots/) are the demo home page at 1280×1080 and 2x scale, in light and dark. Retake them after any visual change.
