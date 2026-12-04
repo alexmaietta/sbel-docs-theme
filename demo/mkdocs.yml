@@ -1,7 +1,7 @@
 site_name: Demo Project
 site_description: "A demo site for the SBEL docs theme"
-site_url: https://alexmaietta.github.io/sbel-docs-theme/
-repo_url: https://github.com/alexmaietta/sbel-docs-theme
+site_url: https://uwsbel.github.io/sbel-docs-theme/
+repo_url: https://github.com/uwsbel/sbel-docs-theme
 repo_name: GitHub
 strict: true
 
@@ -61,7 +61,7 @@ extra:
   generator: false
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/alexmaietta/sbel-docs-theme
+      link: https://github.com/uwsbel/sbel-docs-theme
       name: Source on GitHub
 
 plugins:

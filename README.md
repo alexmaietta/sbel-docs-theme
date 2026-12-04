@@ -12,7 +12,7 @@
 Add the package to the docs requirements.
 
 ```
-mkdocs-sbel @ git+https://github.com/alexmaietta/sbel-docs-theme@v0.1.0
+mkdocs-sbel @ git+https://github.com/uwsbel/sbel-docs-theme@v0.1.0
 ```
 
 Turn on the plugin with the Material theme.
@@ -78,7 +78,7 @@ mv src/mkdocs_sbel/templates/assets/sbel/sbel-logo.html src/mkdocs_sbel/template
 
 ## Demo
 
-[demo/](demo/) is a small docs site for a fictional project, live at [alexmaietta.github.io/sbel-docs-theme](https://alexmaietta.github.io/sbel-docs-theme/). It has a home page with a hero, cards and code tabs, a getting started page, a guide, a reference page with tables and definition lists, and a page that shows every component. Use it to check theme changes in both color schemes.
+[demo/](demo/) is a small docs site for a fictional project, live at [uwsbel.github.io/sbel-docs-theme](https://uwsbel.github.io/sbel-docs-theme/). It has a home page with a hero, cards and code tabs, a getting started page, a guide, a reference page with tables and definition lists, and a page that shows every component. Use it to check theme changes in both color schemes.
 
 ```
 pip install -e .
