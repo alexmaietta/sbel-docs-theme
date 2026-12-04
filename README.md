@@ -12,7 +12,7 @@
 Add the package to the docs requirements.
 
 ```
-mkdocs-sbel @ git+https://github.com/uwsbel/sbel-docs-theme@v0.1.0
+mkdocs-sbel @ git+https://github.com/uwsbel/sbel-docs-theme@v0.1.1
 ```
 
 Turn on the plugin with the Material theme.
