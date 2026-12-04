@@ -14,10 +14,6 @@ projects:
     url: https://projectchrono.org/
     repo: https://github.com/projectchrono/chrono
     description: Open-source multi-physics simulation engine
-  - name: Chrono Compute
-    url: https://alexmaietta.github.io/chrono-compute/
-    repo: https://github.com/alexmaietta/chrono-compute
-    description: Cross-platform GPU compute and render hardware interface
   - name: DEM-Engine
     url: https://github.com/projectchrono/DEM-Engine
     description: Dual-GPU DEM solver with complex grain geometry support

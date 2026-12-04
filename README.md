@@ -5,7 +5,7 @@
   <img alt="Demo home page in the dark scheme" src="demo/screenshots/home-dark.png" width="49%">
 </p>
 
-Simulation Based Engineering Lab branding for MkDocs Material docs. It keeps a minimal Material look and adds the SBEL logo, favicons, a lab credit in the footer and links to the lab's other projects.
+[Simulation Based Engineering Lab](https://sbel.wisc.edu/) branding for [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) docs. It keeps a minimal Material look and adds the SBEL logo, favicons, a lab credit in the footer and links to the lab's other projects.
 
 ## Use it
 
