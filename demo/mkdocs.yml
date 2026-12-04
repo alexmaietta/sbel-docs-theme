@@ -1,5 +1,6 @@
 site_name: Demo Project
 site_description: "A demo site for the SBEL docs theme"
+site_url: https://alexmaietta.github.io/sbel-docs-theme/
 repo_url: https://github.com/alexmaietta/sbel-docs-theme
 repo_name: GitHub
 strict: true
